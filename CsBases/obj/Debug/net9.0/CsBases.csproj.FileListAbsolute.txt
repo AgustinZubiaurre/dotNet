@@ -1,0 +1,28 @@
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\bin\Debug\net9.0\CsBases.exe
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\bin\Debug\net9.0\CsBases.deps.json
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\bin\Debug\net9.0\CsBases.runtimeconfig.json
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\bin\Debug\net9.0\CsBases.dll
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\bin\Debug\net9.0\CsBases.pdb
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\CsBases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\CsBases.AssemblyInfoInputs.cache
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\CsBases.AssemblyInfo.cs
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\CsBases.csproj.CoreCompileInputs.cache
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\CsBases.dll
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\refint\CsBases.dll
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\CsBases.pdb
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\CsBases.genruntimeconfig.cache
+C:\Users\agustin.zubiaurre\OneDrive - Accenture\Desktop\DotNET\CsBases\obj\Debug\net9.0\ref\CsBases.dll
+C:\DotNET\CsBases\bin\Debug\net9.0\CsBases.exe
+C:\DotNET\CsBases\bin\Debug\net9.0\CsBases.deps.json
+C:\DotNET\CsBases\bin\Debug\net9.0\CsBases.runtimeconfig.json
+C:\DotNET\CsBases\bin\Debug\net9.0\CsBases.dll
+C:\DotNET\CsBases\bin\Debug\net9.0\CsBases.pdb
+C:\DotNET\CsBases\obj\Debug\net9.0\CsBases.GeneratedMSBuildEditorConfig.editorconfig
+C:\DotNET\CsBases\obj\Debug\net9.0\CsBases.AssemblyInfoInputs.cache
+C:\DotNET\CsBases\obj\Debug\net9.0\CsBases.AssemblyInfo.cs
+C:\DotNET\CsBases\obj\Debug\net9.0\CsBases.csproj.CoreCompileInputs.cache
+C:\DotNET\CsBases\obj\Debug\net9.0\CsBases.dll
+C:\DotNET\CsBases\obj\Debug\net9.0\refint\CsBases.dll
+C:\DotNET\CsBases\obj\Debug\net9.0\CsBases.pdb
+C:\DotNET\CsBases\obj\Debug\net9.0\CsBases.genruntimeconfig.cache
+C:\DotNET\CsBases\obj\Debug\net9.0\ref\CsBases.dll
